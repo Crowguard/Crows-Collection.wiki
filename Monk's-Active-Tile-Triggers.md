@@ -1,20 +1,20 @@
-+ Action List
+# Action List
 
 * [[[Activate/Deactivate]]] ^^GM^^
 * [[[Active Effect]]]
 * [[[Add Item]]]
 * [[[Add to Combat]]]
 * [[[Alter]]] ^^GM^^
- * Attributes
-  * [[[Actors]]]
-  * [[[Drawings]]]
-  * [[[Lights]]]
-  * [[[Scenes]]]
-  * [[[Sounds]]]
-  * [[[Terrain]]]
-  * [[[Tiles]]]
-  * [[[Tokens]]]
-  * [[[Walls]]]
+  * Attributes
+    * [[[Actors]]]
+    * [[[Drawings]]]
+    * [[[Lights]]]
+    * [[[Scenes]]]
+    * [[[Sounds]]]
+    * [[[Terrain]]]
+    * [[[Tiles]]]
+    * [[[Tokens]]]
+    * [[[Walls]]]
 * [[[Attack]]]
 * [[[Change Permissions]]] ^^GM^^
 * [[[Change Scene]]]
@@ -22,8 +22,6 @@
 * [[[Chat Message]]] - Additional functionality with the module [[[https://foundryvtt.com/packages/polyglot |Polyglot]]].
 * [[[Create Journal Note]]]
 * [[[Create Token]]]
-* --[[[Cycle Images]]]-- ^^GM^^ Deprecated in 1.0.85. Replaced with [[[Switch Tile Image]]].
-* --[[[Cycle Images, Set Image]]]--^^GM^^ Deprecated in 1.0.85. Replaced with [[[Switch Tile Image]]].
 * [[[Delete Entities]]]
 * [[[Elevation]]]
 * [[[Global Volume]]]
