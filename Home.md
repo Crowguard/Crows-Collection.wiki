@@ -1,3 +1,3 @@
 Welcome to the Crows-Collection wiki!
 
-[[/Open_FQL_Quest_Log/Open_FQL_Quest_Log_Example.gif]]
+[[https://github.com/Crowguard/Crows-Collection/blob/48d112fcd1b24f28eb9dee3e33cf9c8819d50324/Show_Dialog_01_HTML.txt]]
