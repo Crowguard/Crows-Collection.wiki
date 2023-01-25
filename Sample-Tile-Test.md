@@ -14,6 +14,8 @@ picture here
 <details><summary>Click here to view the Show Dialog HTML</summary>
 <p>
 
+Copy & paste the code block into the Show Dialog's content field.
+
 ```
 <form>
   Which phase?:
@@ -40,6 +42,7 @@ picture here
 <details><summary>Click here to view Tile Template JSON Data</summary>
 <p>
 
+Copy & paste this into Notepad and save it as a `.JSON` file. Then import it using MATT's [Tile Templates].
 
 ```
 {
