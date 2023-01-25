@@ -1,3 +1,8 @@
+* Use the [[Data Inspector|https://www.foundryvtt-hub.com/package/data-inspector/]] module to add a new "Data" button to the header of Foundry actor sheets; this will bring up a listing of all attributes & flags being stored on that character.
+* I don't recommend modifying most of these via [Monk's Active Tile Triggers]. If you need a tile to modify one of them, use [[DFred's Convenient Effects|https://foundryvtt.com/packages/dfreds-convenient-effects|]]  to modify the attribute, then use a tile to toggle the [[Convenient Effect|MATT-Convenient Effect]].
+
+## Ability Scores
+
 Start with `abilities.`
 
 Then pick your attribute.
@@ -14,33 +19,18 @@ Then pick your your type
 * `mod` = Intelligence bonus
 * `save` = Intelligence saving throw.
 
-So 
+So checking for a character's strength score would be `abilities.str.value`.
 
 
-***
+## Skills
 
 
-|||||||| **Coins**  ||||||||
-|| currency.pp|| Coinage, platinum ||  Integer  || ||
-|| currency.ep|| Coinage, electrum ||  Integer  || ||
-|| currency.gp|| Coinage, gold ||  Integer  || ||
-|| currency.sp|| Coinage, silver ||  Integer  || ||
-|| currency.cp|| Coinage, copper ||  Integer  || ||
-|||||||| **Details**  ||||||||
-|| details.age || Character Age|| Integer  || ||
-|| details.cr|| NPC/Monster CR ||  Integer  || ||
-|| details.height || Character Height || String || Stored as a string, so you won't be _
-able to make a trap that only hits _
-characters over 5 feet tall sadly.  ||
-|| details.level|| Character Levels ||  Integer  || ||
-|| details.weight|| Character Weight||  Integer || ||
-|| details.xp|| Experience Points ||  Integer  || ||
-|||||||| **Traits**  ||||||||
-|| traits.size || Character size ||  tiny = Tiny _
-sm = Small _
-med = Medium _
-lg = Large _
-huge = Huge _
-grg = Gargantuan || ||
-|| traits.languages.value|| Languages || String || ||
-[[/div]]
+## Currency
+
+| Coins | Description | Values | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| currency.pp | Coinage, platinum |  Integer  | |
+| currency.gp | Coinage, gold |  Integer  | |
+| currency.ep | Coinage, electrum |  Integer  | |
+| currency.sp | Coinage, silver |  Integer  | |
+| currency.cp | Coinage, copper |  Integer  | |
