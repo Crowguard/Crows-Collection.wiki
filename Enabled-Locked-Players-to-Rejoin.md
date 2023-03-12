@@ -8,6 +8,7 @@ Go to the end, delete `= disabled`, the equals sign, and the space. Last things 
 
 If that doesn't work, change the `disabled` to `enabled`, then hit enter.
 
+The video below has an error; I typed `parentheses` when I meant `quotation marks`.
 
 https://user-images.githubusercontent.com/99844555/223933574-4314018d-4ccf-4be8-bd98-ba51f96ebc6f.mp4
 
