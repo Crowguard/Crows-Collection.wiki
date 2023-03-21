@@ -3,10 +3,7 @@ Find & click the inspect element button
 Click the user dropdown
 Expand the selected information that appears in the console
 Find your name
-Double click "value"
-Go to the end, delete `= disabled`, the equals sign, and the space. Last things there should be the userid and parentheses. Then hit enter.
-
-If that doesn't work, change the `disabled` to `enabled`, then hit enter.
+Double click the `disabled, change the `disabled` to `enabled`, then hit enter. Then try to log in.
 
 The video below has an error; I typed `parentheses` when I meant `quotation marks`.
 
