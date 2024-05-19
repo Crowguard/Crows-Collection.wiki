@@ -1,8 +1,6 @@
 ```js
-// Extract the necessary arguments from the start
 const [tokenD, tokenScale] = await pf2eAnimations.macroHelpers(args);
 
-// Find the text tile
 const textTile = Tagger.getByTag("Text Tile");
 
 if (!args.length) args[0] = await Sequencer.EffectManager.getEffects({ origin: "aura-effect-blacklight", source: tokenD }).length ? "off" : "on";
