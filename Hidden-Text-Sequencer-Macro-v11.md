@@ -1,29 +1,24 @@
 ```js
-const [tokenD, tokenScale] = await pf2eAnimations.macroHelpers(args);
+const on = {dim: 30, bright: 15, animation: {type: "flame", speed: 1, intensity: 1}, color: "#8000ff"};
+const light = token.document.light.dim === on.dim ? {dim: 0, bright: 0} : on;
+await token.document.update({light});
 
+// The Tag inside the quotation marks here needs to match the Tag on the scene.
 const textTile = Tagger.getByTag("Text Tile");
 
-if (!args.length) args[0] = await Sequencer.EffectManager.getEffects({ origin: "aura-effect-blacklight", source: tokenD }).length ? "off" : "on";
+if(Sequencer.EffectManager.getEffects({name: "Hidden Text", object: token}).length > 0) return Sequencer.EffectManager.endEffects({name: "Hidden Text", object: token});
 
-const gridUnits = 13;
-
-if (args[0] == "on") {
-    new Sequence({ moduleName: "PF2e Animations", softFail: true })
-        .effect()
-            .file("jb2a.fog_cloud.01.white", true)
-            .atLocation(tokenD)
-            .persist(true)
-            .attachTo(tokenD)
-            .belowTokens(true)
-            .mask(textTile)
-            .belowTiles(false)
-            .tint("#ff1a1a")
-            .zIndex(-10)
-            .origin("aura-effect-blacklight")
-            .name("Blacklight")
-            .size(gridUnits, { gridUnits: true })
-        .play();
-} else if (args[0] == "off") {
-    await Sequencer.EffectManager.endEffects({ origin: "aura-effect-blacklight", source: tokenD });
-}
+new Sequence()
+	.effect()
+		.name("Hidden Text")    
+		.file("jb2a.fog_cloud.01.white", true)
+		.atLocation(token)
+		.persist(true)
+		.attachTo(token)
+		.belowTokens(true)
+		.mask(textTile)
+		.size({ width: 20, height: 30})
+		.tint("#ff0000")
+		.size(12, { gridUnits: true })
+.play();
 ```
