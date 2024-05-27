@@ -17,7 +17,6 @@ new Sequence()
 		.attachTo(token)
 		.belowTokens(true)
 		.mask(textTile)
-		.size({ width: 20, height: 30})
 		.tint("#ff0000")
 		.size(12, { gridUnits: true })
 .play();
